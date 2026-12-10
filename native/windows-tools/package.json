@@ -1,0 +1,13 @@
+{
+  "name": "tongzhuo-windows-document-tools",
+  "private": true,
+  "type": "module",
+  "version": "0.9.0",
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "docx": "9.15.1",
+    "mammoth": "1.13.0",
+    "pdfjs-dist": "6.5.438",
+    "pdfkit": "0.20.2"
+  }
+}
