@@ -1,4 +1,4 @@
-# 同桌 · Tongzhuo Codex Meeting
+# Agent Meeting · 同桌
 
 让每个人的 Codex 携带自己的对话背景和项目资源，进入同一个协作工作台。
 
@@ -48,8 +48,8 @@ flowchart LR
 准备 Node.js 22+、Git，以及已登录的独立 Codex 桌面软件。中心服务器无需安装 Codex。
 
 ```sh
-git clone https://github.com/624547260/tongzhuo-codex-meeting.git
-cd tongzhuo-codex-meeting
+git clone https://github.com/624547260/agent-meeting.git
+cd agent-meeting
 ```
 
 ### 1. 单机启动自己的会议中心
