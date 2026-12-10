@@ -1,0 +1,17 @@
+[Unit]
+Description=Tongzhuo Codex Meeting Hub
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/apps/codex-meeting/current
+EnvironmentFile=%h/apps/codex-meeting/config/hub.env
+ExecStart=%h/apps/codex-meeting/runtime/bin/node %h/apps/codex-meeting/current/server.mjs
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=15
+UMask=0077
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target
